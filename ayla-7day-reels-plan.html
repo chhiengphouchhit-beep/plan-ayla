@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<title>7-Day Reels Plan for AYLA Promotion</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --navy:#0d1a4b;
+  --navy-2:#16247e;
+  --gold:#eba53c;
+  --gold-2:#f4b942;
+  --gold-dark:#c9861f;
+  --bg:#f3f4f9;
+  --card:#ffffff;
+  --ink:#161a3d;
+  --muted:#6b7280;
+  --line:#e7e8f1;
+  --purpose-bg:#eef1fb;
+}
+
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:'Noto Sans Khmer','Battambang',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.6;
+}
+
+/* ===== Header ===== */
+.header{
+  background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);
+  color:#fff;
+  padding:36px 24px 0;
+  text-align:center;
+}
+.logo-circle{
+  width:52px;height:52px;border-radius:50%;
+  background:var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 14px;
+  font-weight:800;color:var(--navy);font-size:15px;
+}
+.eyebrow{
+  font-size:12px;letter-spacing:2px;color:#a9b3e8;
+  text-transform:uppercase;font-weight:600;margin-bottom:10px;
+}
+.header h1{
+  margin:0;font-size:clamp(26px,4vw,38px);font-weight:800;line-height:1.25;
+}
+.header h1 span{color:var(--gold);}
+.header p{
+  max-width:640px;margin:14px auto 0;color:#c7cdef;font-size:14.5px;
+}
+.btn-row{
+  display:flex;gap:10px;justify-content:center;margin:22px 0 0;flex-wrap:wrap;
+}
+.btn{
+  border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.06);
+  color:#fff;padding:9px 18px;border-radius:999px;
+  font-size:13px;font-weight:600;cursor:pointer;
+  font-family:inherit;
+}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:var(--navy);}
+.btn:hover{filter:brightness(1.1);}
+.header-spacer{height:26px;}
+
+/* ===== Stats bar ===== */
+.stats-bar{
+  background:#fff2dc;
+  border-bottom:1px solid #f0d9a8;
+  display:flex;justify-content:center;gap:0;flex-wrap:wrap;
+}
+.stat{
+  padding:14px 28px;text-align:center;border-right:1px solid #f0d9a8;
+}
+.stat:last-child{border-right:none;}
+.stat .label{font-size:11px;color:var(--gold-dark);font-weight:700;letter-spacing:.5px;text-transform:uppercase;}
+.stat .value{font-size:15px;font-weight:700;color:var(--ink);margin-top:2px;}
+
+/* ===== Intro ===== */
+.intro{max-width:900px;margin:34px auto 6px;padding:0 20px;text-align:center;}
+.intro h2{font-size:20px;margin:0 0 8px;color:var(--navy);}
+.intro p{color:var(--muted);font-size:14px;margin:0;}
+
+/* ===== Cards ===== */
+.wrap{max-width:900px;margin:0 auto;padding:26px 20px 60px;}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  margin-bottom:22px;
+  overflow:hidden;
+  box-shadow:0 1px 3px rgba(20,25,60,.04);
+}
+.card-top{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:18px 22px 0;flex-wrap:wrap;gap:10px;
+}
+.tag-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.day-badge{
+  background:#fff;border:1px solid var(--line);
+  color:var(--navy);font-weight:800;font-size:12.5px;
+  padding:6px 12px;border-radius:8px;white-space:nowrap;
+}
+.tag{font-size:11px;font-weight:800;padding:5px 12px;border-radius:999px;letter-spacing:.3px;}
+.tag-promo{background:var(--gold-2);color:#17204f;}
+.tag-ict{background:#b9c8ff;color:#1b2a6b;}
+.tag-academic{background:#9be8cf;color:#075c46;}
+.tag-school{background:#d9c4ff;color:#4a1f8f;}
+
+.dl-btn{
+  background:var(--navy);color:#fff;border:none;
+  padding:9px 16px;border-radius:8px;font-size:12.5px;font-weight:700;
+  cursor:pointer;font-family:inherit;white-space:nowrap;
+}
+.dl-btn:hover{filter:brightness(1.15);}
+
+.card-title{
+  padding:14px 22px 0;font-size:23px;font-weight:800;color:var(--navy);
+}
+
+.purpose-box{
+  margin:16px 22px 0;background:var(--purpose-bg);
+  border-radius:10px;padding:12px 16px;
+}
+.purpose-box .lbl{font-size:11px;font-weight:800;color:var(--gold-dark);text-transform:uppercase;letter-spacing:.4px;}
+.purpose-box p{margin:4px 0 0;font-size:13.5px;color:#333a5c;}
+
+.card-body{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  margin-top:18px;border-top:1px solid var(--line);
+}
+.col{padding:16px 22px;}
+.col:first-child{border-right:1px solid var(--line);}
+.col h4{margin:0 0 10px;font-size:12px;color:var(--gold-dark);text-transform:uppercase;letter-spacing:.4px;font-weight:800;}
+.col .script p{font-size:13.5px;color:#31355c;margin:0 0 9px;}
+.col .script ul{margin:0 0 9px;padding-left:16px;}
+.col .script li{font-size:13.5px;color:#31355c;margin-bottom:6px;}
+.col .script li b{color:var(--navy);}
+.col .shot{font-size:13.5px;color:#31355c;margin:0 0 9px;}
+.col .shot b{color:var(--navy);}
+
+.cc-block{border-top:1px solid var(--line);padding:16px 22px;}
+.cc-block h4{margin:0 0 6px;font-size:12px;color:var(--gold-dark);text-transform:uppercase;letter-spacing:.4px;font-weight:800;}
+.cc-block p{margin:0;font-size:13.5px;color:#31355c;}
+
+.full-caption{border-top:1px solid var(--line);padding:16px 22px;background:#fbfbff;}
+.full-caption h4{margin:0 0 10px;font-size:12px;color:var(--gold-dark);text-transform:uppercase;letter-spacing:.4px;font-weight:800;}
+.full-caption .fc-title{font-weight:700;color:var(--navy);margin:0 0 8px;font-size:14px;}
+.full-caption p{margin:0 0 8px;font-size:13px;color:#31355c;}
+.full-caption ul{margin:0 0 10px;padding-left:18px;}
+.full-caption li{font-size:13px;color:#31355c;margin-bottom:6px;}
+.full-caption li b{color:var(--navy);}
+.full-caption .fc-tags{font-size:12px;color:#5a63a8;margin-top:2px;}
+
+.cta-box{
+  position:relative;overflow:hidden;
+  background:var(--navy);color:#fff;padding:20px 22px 24px;
+}
+.cta-top{display:flex;justify-content:space-between;align-items:flex-start;}
+.cta-info{font-size:10.5px;color:#8f9ad4;text-transform:uppercase;letter-spacing:.5px;font-weight:700;}
+.cta-pill{background:var(--gold-2);color:#17204f;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap;}
+.cta-year{font-size:12.5px;color:#c7cdef;margin-top:12px;}
+.cta-big{font-weight:800;font-size:24px;color:var(--gold);margin-top:2px;}
+.cta-deadline{font-size:12.5px;color:#c7cdef;margin-top:6px;}
+.cta-phone{font-weight:700;font-size:14px;color:#fff;margin-top:8px;}
+.ring-deco{
+  position:absolute;right:-45px;bottom:-65px;
+  width:170px;height:170px;border-radius:50%;
+  border:22px solid var(--gold);opacity:.9;
+}
+
+@media(max-width:640px){
+  .card-body{grid-template-columns:1fr;}
+  .col:first-child{border-right:none;border-bottom:1px solid var(--line);}
+  .stat{padding:12px 18px;}
+  .card-top{flex-direction:column;align-items:flex-start;}
+}
+
+.footer-note{max-width:900px;margin:0 auto 50px;padding:0 20px;text-align:center;color:var(--muted);font-size:12.5px;}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo-circle">AYLA</div>
+  <div class="eyebrow">Content Production Portfolio</div>
+  <h1>7-Day Reels Plan<br><span>for AYLA Promotion</span></h1>
+  <p>មគ្គុទ្ទេសក៍ផលិត Content សម្រាប់យុទ្ធនាការចុះឈ្មោះ 2026–2027 ដោយច្របល់ Promotion, School Life និង Digital Technologies content។</p>
+  <div class="btn-row">
+    <button class="btn" onclick="copyPlan()">📋 ចម្លងគម្រោង</button>
+    <button class="btn" onclick="window.print()">⬇️ Download PDF</button>
+    <button class="btn primary">👥 Share with team</button>
+  </div>
+  <div class="header-spacer"></div>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><div class="label">រយៈពេល Promotion</div><div class="value">3–5 ខែ</div></div>
+  <div class="stat"><div class="label">កាលកំណត់ចុះឈ្មោះ</div><div class="value">14 សីហា 2026</div></div>
+  <div class="stat"><div class="label">ទំនាក់ទំនង</div><div class="value">070 533 397 | 070 533 379</div></div>
+</div>
+
+<div class="intro">
+  <h2>Content ត្រូវបានរៀបចំតាម Promotion និងតម្លៃសិក្សា</h2>
+  <p>7 ថ្ងៃ x វីដេអូ Reels ប្រវែង 40s មួយ/ថ្ងៃ។ ថ្ងៃទី 1 និងទី 6 ផ្តោតលើ Promotion ដោយផ្ទាល់ ចំណែកថ្ងៃផ្សេងទៀតបង្ហាញតម្លៃសិក្សា ដើម្បីកុំឲ្យ Page មានអារម្មណ៍លក់ Promotion តែមួយមុខ។</p>
+</div>
+
+<div class="wrap" id="cards">
+
+  <!-- DAY 1 -->
+  <div class="card">
+    <div class="card-top">
+      <div class="tag-row"><span class="day-badge">ថ្ងៃ 1</span><span class="tag tag-promo">PROMOTION</span></div>
+      <button class="dl-btn" onclick="window.print()">⬇ Download Design Card</button>
+    </div>
+    <div class="card-title">ឱកាសពិសេស! សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+    <div class="purpose-box"><div class="lbl">គោលបំណង</div><p>បង្ហាញ Promotion ច្បាស់ និងជំរុញឲ្យអ្នកមើលចុះឈ្មោះ។</p></div>
+    <div class="card-body">
+      <div class="col">
+        <h4>Voice-over / Script</h4>
+        <div class="script">
+          <p>ឱកាសពិសេសសម្រាប់ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027 បានមកដល់ហើយ!</p>
+          <p>ចុះឈ្មោះសិក្សានៅ Australia Young Leaders Academy ទទួលបានការសិក្សាឥតគិតថ្លៃ 3 ដល់ 5 ខែ។</p>
+          <p>រៀនតាមកម្មវិធីសិក្សាអន្តរជាតិ Western Australia ចាប់ពីមត្តេយ្យ រហូតដល់ថ្នាក់ទី 12។</p>
+          <p>Promotion នេះផុតកំណត់ថ្ងៃទី 14 សីហា 2026។ សូមទាក់ទងឥឡូវនេះ មុនអស់ពេលវេលា។</p>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Graphics / Shot List</h4>
+        <div class="shot"><b>Opening:</b> Parent និងកូនដើរចូលសាលា / ប៉ាណូផ្ទាំង AYLA</div>
+        <div class="shot"><b>B-roll:</b> សិស្សញញឹមក្នុងថ្នាក់ និងទីធ្លា</div>
+        <div class="shot"><b>Graphic:</b> "3–5 ខែ ឥតគិតថ្លៃ" លេចឡើងបែបក្រាហ្វិក</div>
+        <div class="shot"><b>Ending:</b> Logo + ថ្ងៃផុតកំណត់ + លេខទូរស័ព្ទ</div>
+      </div>
+    </div>
+    <div class="cc-block"><h4>Caption / CTA</h4><p>ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026 ដើម្បីទទួលបានការសិក្សាឥតគិតថ្លៃ 3–5 ខែ។</p></div>
+    <div class="cta-box">
+      <div class="cta-top"><span class="cta-info">ព័ត៌មានទូទៅសម្រាប់ Content</span><span class="cta-pill">9 ថ្ងៃទៀត គិតដល់ 14 សីហា</span></div>
+      <div class="cta-year">ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027</div>
+      <div class="cta-big">សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+      <div class="cta-deadline">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026</div>
+      <div class="cta-phone">070 533 397 | 070 533 379</div>
+      <div class="ring-deco"></div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="card">
+    <div class="card-top">
+      <div class="tag-row"><span class="day-badge">ថ្ងៃ 2</span><span class="tag tag-ict">DIGITAL TECHNOLOGIES</span></div>
+      <button class="dl-btn" onclick="window.print()">⬇ Download Design Card</button>
+    </div>
+    <div class="card-title">សិស្ស AYLA រៀន ICT អ្វីខ្លះ?</div>
+    <div class="purpose-box"><div class="lbl">គោលបំណង</div><p>បង្ហាញតម្លៃសិក្សា Digital Technologies ដើម្បីបង្កើនទំនុកចិត្តលើកម្មវិធីសិក្សា។</p></div>
+    <div class="card-body">
+      <div class="col">
+        <h4>Voice-over / Script</h4>
+        <div class="script">
+          <p>តើកូនអ្នករៀន ICT អ្វីខ្លះនៅ AYLA?</p>
+          <p>សិស្សចាប់ផ្តើមរៀន Digital Technologies តាំងពីមត្តេយ្យ តាមកម្មវិធីសិក្សា Western Australian Curriculum។</p>
+          <p>សិស្សរៀនប្រើ tablet រៀនកូដដំបូង និងរៀនប្រមូលទិន្នន័យតាមវិធីសាស្ត្រសាមញ្ញ។</p>
+          <p>នេះជាមូលដ្ឋានសម្រាប់ការគិតបែប Computational Thinking ដែលមានប្រយោជន៍ដល់អនាគតកូនអ្នក។</p>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Graphics / Shot List</h4>
+        <div class="shot"><b>Opening:</b> សិស្សចូលថ្នាក់ ICT កាន់ tablet</div>
+        <div class="shot"><b>B-roll:</b> Close-up អេក្រង់បង្ហាញ coding blocks ពណ៌ៗ</div>
+        <div class="shot"><b>Graphic:</b> Text overlay "Digital Technologies Curriculum"</div>
+        <div class="shot"><b>Ending:</b> គ្រូជួយសិស្ស + Logo AYLA</div>
+      </div>
+    </div>
+    <div class="cc-block"><h4>Caption / CTA</h4><p>មកស្គាល់កម្មវិធីសិក្សា Digital Technologies នៅ AYLA ចាប់ពីមត្តេយ្យ។</p></div>
+    <div class="cta-box">
+      <div class="cta-top"><span class="cta-info">ព័ត៌មានទូទៅសម្រាប់ Content</span><span class="cta-pill">8 ថ្ងៃទៀត គិតដល់ 14 សីហា</span></div>
+      <div class="cta-year">ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027</div>
+      <div class="cta-big">សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+      <div class="cta-deadline">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026</div>
+      <div class="cta-phone">070 533 397 | 070 533 379</div>
+      <div class="ring-deco"></div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="card">
+    <div class="card-top">
+      <div class="tag-row"><span class="day-badge">ថ្ងៃ 3</span><span class="tag tag-academic">ACADEMIC VALUE</span></div>
+      <button class="dl-btn" onclick="window.print()">⬇ Download Design Card</button>
+    </div>
+    <div class="card-title">Western Australian Curriculum មានអ្វីពិសេស?</div>
+    <div class="purpose-box"><div class="lbl">គោលបំណង</div><p>បញ្ជាក់ពីគុណភាពសិក្សា និងបង្កើនទំនុកចិត្តលើកម្មវិធីសិក្សា។</p></div>
+    <div class="card-body">
+      <div class="col">
+        <h4>Voice-over / Script</h4>
+        <div class="script">
+          <p><b>AYLA បង្រៀនតាមកម្មវិធីសិក្សាអូស្ត្រាលី Western Australian Curriculum ពិតៗ! 🇦🇺✨</b></p>
+          <p>កម្មវិធីនេះមិនគ្រាន់តែឲ្យសិស្សចេះមេរៀនទេ វាជួយឲ្យកូនចេះគិត ចេះប្រើបច្ចេកវិទ្យា ចេះនិយាយបង្ហាញខ្លួន និងចេះអាន-គណនាបានល្អ។</p>
+          <p>សិស្ស AYLA រៀនទាំងចំណេះដឹង និងចេះយកទៅអនុវត្តជាក់ស្តែង ដើម្បីក្លាយជាអ្នកដឹកនាំវ័យក្មេងដែលមានទំនុកចិត្ត! 🌟</p>
+          <p>ចង់ដឹងបន្ថែម? ផ្ញើសារមកកាន់ទំព័រយើងឥឡូវនេះ! 📩</p>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Graphics / Shot List</h4>
+        <div class="shot"><b>Opening:</b> សិស្សពិភាក្សាជាក្រុមក្នុងថ្នាក់</div>
+        <div class="shot"><b>B-roll:</b> គម្រោងជាក់ស្តែង / បទបង្ហាញរបស់សិស្ស</div>
+        <div class="shot"><b>Graphic:</b> Badge "Western Australian Curriculum"</div>
+        <div class="shot"><b>Ending:</b> សិស្សញញឹម + Logo AYLA</div>
+      </div>
+    </div>
+    <div class="cc-block"><h4>Caption / CTA</h4><p>កម្មវិធីសិក្សា Western Australian Curriculum មូលដ្ឋានរឹងមាំសម្រាប់អនាគតកូនអ្នក។</p></div>
+    <div class="cta-box">
+      <div class="cta-top"><span class="cta-info">ព័ត៌មានទូទៅសម្រាប់ Content</span><span class="cta-pill">7 ថ្ងៃទៀត គិតដល់ 14 សីហា</span></div>
+      <div class="cta-year">ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027</div>
+      <div class="cta-big">សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+      <div class="cta-deadline">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026</div>
+      <div class="cta-phone">070 533 397 | 070 533 379</div>
+      <div class="ring-deco"></div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="card">
+    <div class="card-top">
+      <div class="tag-row"><span class="day-badge">ថ្ងៃ 4</span><span class="tag tag-ict">DIGITAL TECHNOLOGIES</span></div>
+      <button class="dl-btn" onclick="window.print()">⬇ Download Design Card</button>
+    </div>
+    <div class="card-title">Coding មិនមែនសម្រាប់តែអ្នកជំនាញទេ</div>
+    <div class="purpose-box"><div class="lbl">គោលបំណង</div><p>បំបាត់ការភ័យខ្លាចរបស់ឪពុកម្តាយ ចំពោះ Coding សម្រាប់កូនអាយុតូច។</p></div>
+    <div class="card-body">
+      <div class="col">
+        <h4>Voice-over / Script</h4>
+        <div class="script">
+          <p>កូនអាយុតូចអាចរៀន Coding បានមែនទេ?</p>
+          <p>នៅ AYLA សិស្សរៀនបង្កើត game សាមញ្ញ តាមរយៈគម្រោងជាក់ស្តែង។</p>
+          <p>សិស្សរៀនពី Algorithm ជាជំហានតូចៗ និង Decomposition ការបំបែកបញ្ហាធំឲ្យក្លាយជាងាយ។</p>
+          <p>ជំនាញនេះជួយឲ្យកូនចេះគិតជាដំណាក់កាល និងដោះស្រាយបញ្ហាក្នុងជីវិតពិត។</p>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Graphics / Shot List</h4>
+        <div class="shot"><b>Opening:</b> សិស្សអង្គុយមុខអេក្រង់ញញឹម</div>
+        <div class="shot"><b>B-roll:</b> Coding blocks ពណ៌ៗផ្លាស់ទីលើអេក្រង់</div>
+        <div class="shot"><b>Graphic:</b> Text "Algorithm • Decomposition"</div>
+        <div class="shot"><b>Ending:</b> សិស្សអបអរសាទរ + Logo AYLA</div>
+      </div>
+    </div>
+    <div class="cc-block"><h4>Caption / CTA</h4><p>Coding ជួយឲ្យកូនចេះគិតជាដំណាក់កាល និងដោះស្រាយបញ្ហា។</p></div>
+    <div class="cta-box">
+      <div class="cta-top"><span class="cta-info">ព័ត៌មានទូទៅសម្រាប់ Content</span><span class="cta-pill">6 ថ្ងៃទៀត គិតដល់ 14 សីហា</span></div>
+      <div class="cta-year">ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027</div>
+      <div class="cta-big">សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+      <div class="cta-deadline">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026</div>
+      <div class="cta-phone">070 533 397 | 070 533 379</div>
+      <div class="ring-deco"></div>
+    </div>
+  </div>
+
+  <!-- DAY 5 -->
+  <div class="card">
+    <div class="card-top">
+      <div class="tag-row"><span class="day-badge">ថ្ងៃ 5</span><span class="tag tag-school">SCHOOL EXPERIENCE</span></div>
+      <button class="dl-btn" onclick="window.print()">⬇ Download Design Card</button>
+    </div>
+    <div class="card-title">រៀននៅបាត់ដំបង តែត្រៀមខ្លួនសម្រាប់អនាគតសកល</div>
+    <div class="purpose-box"><div class="lbl">គោលបំណង</div><p>បង្ហាញថា AYLA Battambang មានគុណភាពស្មើសាខាភ្នំពេញ។</p></div>
+    <div class="card-body">
+      <div class="col">
+        <h4>Voice-over / Script</h4>
+        <div class="script">
+          <p>កូនអ្នកមិនចាំបាច់ធ្វើដំណើរឆ្ងាយទេ ក៏អាចទទួលការអប់រំកម្រិតអន្តរជាតិបានដែរ។</p>
+          <p>AYLA Battambang ផ្តល់កម្មវិធីសិក្សាដូចគ្នានឹងសាខាភ្នំពេញ ដោយសិស្សអាចរៀន និងរីកចម្រើននៅជិតគ្រួសារ។</p>
+          <p>នេះជាឱកាសល្អសម្រាប់គ្រួសារនៅបាត់ដំបង ដែលចង់បានការអប់រំគុណភាពខ្ពស់។</p>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Graphics / Shot List</h4>
+        <div class="shot"><b>Opening:</b> ទិដ្ឋភាពខាងក្រៅ campus បាត់ដំបង</div>
+        <div class="shot"><b>B-roll:</b> សិស្សធ្វើសកម្មភាពក្នុងសាលា (កីឡា/ថ្នាក់)</div>
+        <div class="shot"><b>Graphic:</b> ផែនទីភ្ជាប់ភ្នំពេញ–បាត់ដំបង</div>
+        <div class="shot"><b>Ending:</b> Logo AYLA Battambang</div>
+      </div>
+    </div>
+    <div class="cc-block"><h4>Caption / CTA</h4><p>AYLA Battambang អប់រំគុណភាពអន្តរជាតិ នៅចំកណ្តាលបាត់ដំបង។</p></div>
+    <div class="cta-box">
+      <div class="cta-top"><span class="cta-info">ព័ត៌មានទូទៅសម្រាប់ Content</span><span class="cta-pill">5 ថ្ងៃទៀត គិតដល់ 14 សីហា</span></div>
+      <div class="cta-year">ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027</div>
+      <div class="cta-big">សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+      <div class="cta-deadline">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026</div>
+      <div class="cta-phone">070 533 397 | 070 533 379</div>
+      <div class="ring-deco"></div>
+    </div>
+  </div>
+
+  <!-- DAY 6 -->
+  <div class="card">
+    <div class="card-top">
+      <div class="tag-row"><span class="day-badge">ថ្ងៃ 6</span><span class="tag tag-promo">PROMOTION / URGENCY</span></div>
+      <button class="dl-btn" onclick="window.print()">⬇ Download Design Card</button>
+    </div>
+    <div class="card-title">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា ដើម្បីទទួលបាន 3–5 ខែឥតគិតថ្លៃ</div>
+    <div class="purpose-box"><div class="lbl">គោលបំណង</div><p>បង្កើតអារម្មណ៍បន្ទាន់ ជំរុញឲ្យចុះឈ្មោះមុនផុតកំណត់។</p></div>
+    <div class="card-body">
+      <div class="col">
+        <h4>Voice-over / Script</h4>
+        <div class="script">
+          <p>នៅសល់ពេលតិចទៀតប៉ុណ្ណោះ!</p>
+          <p>កម្មវិធីសិក្សាឥតគិតថ្លៃ 3–5 ខែ សម្រាប់សិស្សចុះឈ្មោះថ្មី នឹងបញ្ចប់នៅថ្ងៃទី 14 សីហា 2026។</p>
+          <p>កុំរង់ចាំដល់ថ្ងៃចុងក្រោយ ព្រោះកន្លែងមានកំណត់។</p>
+          <p>ចុះឈ្មោះថ្ងៃនេះ ដើម្បីធានាកន្លែងសិក្សាសម្រាប់កូនអ្នក។</p>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Graphics / Shot List</h4>
+        <div class="shot"><b>Opening:</b> Countdown graphic សម្គាល់ថ្ងៃទី 14 សីហា</div>
+        <div class="shot"><b>B-roll:</b> ឪពុកម្តាយចុះឈ្មោះនៅតុទទួលភ្ញៀវ</div>
+        <div class="shot"><b>Graphic:</b> Text ធំ "នៅសល់តែប៉ុន្មានថ្ងៃទៀត!"</div>
+        <div class="shot"><b>Ending:</b> លេខទូរស័ព្ទ + Logo AYLA</div>
+      </div>
+    </div>
+    <div class="cc-block"><h4>Caption / CTA</h4><p>ជិតដល់កាលកំណត់ហើយ! ចុះឈ្មោះឥឡូវនេះ មុនថ្ងៃទី 14 សីហា 2026។</p></div>
+    <div class="cta-box">
+      <div class="cta-top"><span class="cta-info">ព័ត៌មានទូទៅសម្រាប់ Content</span><span class="cta-pill">4 ថ្ងៃទៀត គិតដល់ 14 សីហា</span></div>
+      <div class="cta-year">ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027</div>
+      <div class="cta-big">សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+      <div class="cta-deadline">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026</div>
+      <div class="cta-phone">070 533 397 | 070 533 379</div>
+      <div class="ring-deco"></div>
+    </div>
+  </div>
+
+  <!-- DAY 7 -->
+  <div class="card">
+    <div class="card-top">
+      <div class="tag-row"><span class="day-badge">ថ្ងៃ 7</span><span class="tag tag-school">SCHOOL EXPERIENCE</span></div>
+      <button class="dl-btn" onclick="window.print()">⬇ Download Design Card</button>
+    </div>
+    <div class="card-title">1 ថ្ងៃនៅ AYLA៖ រៀន លេង គិត និងបង្កើតអនាគត</div>
+    <div class="purpose-box"><div class="lbl">គោលបំណង</div><p>បង្ហាញបរិយាកាសពិតប្រាកដ ដើម្បីបង្កើនទំនុកចិត្តគ្រួសារ។</p></div>
+    <div class="card-body">
+      <div class="col">
+        <h4>Voice-over / Script</h4>
+        <div class="script">
+          <p>តើមួយថ្ងៃរបស់សិស្ស AYLA មើលទៅដូចម្តេច?</p>
+          <p>ចាប់ពីព្រឹក ការសិក្សាក្នុងថ្នាក់ សកម្មភាពក្រៅកម្មវិធី រហូតដល់ពេលលេងជាមួយមិត្តភក្តិ។</p>
+          <p>គ្រប់ពេលវេលាសុទ្ធតែជាឱកាសរៀនសូត្រ និងរីកចម្រើន។</p>
+          <p>មកមើលបរិយាកាសពិតនៅ AYLA ដោយខ្លួនឯង។</p>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Graphics / Shot List</h4>
+        <div class="shot"><b>Opening:</b> សិស្សមកដល់សាលា ជួបជុំពេលព្រឹក</div>
+        <div class="shot"><b>B-roll:</b> ស្កត់ខ្លីៗពីថ្នាក់ផ្សេងៗ និងសកម្មភាពកីឡា</div>
+        <div class="shot"><b>Graphic:</b> Timeline text "7:00 AM – 4:00 PM"</div>
+        <div class="shot"><b>Ending:</b> សិស្សញញឹមចាកចេញ + Logo AYLA</div>
+      </div>
+    </div>
+    <div class="cc-block"><h4>Caption / CTA</h4><p>មួយថ្ងៃពេញនៅ AYLA ពោរពេញទៅដោយការរៀន ការលេង និងការរីកចម្រើន។</p></div>
+    <div class="cta-box">
+      <div class="cta-top"><span class="cta-info">ព័ត៌មានទូទៅសម្រាប់ Content</span><span class="cta-pill">3 ថ្ងៃទៀត គិតដល់ 14 សីហា</span></div>
+      <div class="cta-year">ចុះឈ្មោះឆ្នាំសិក្សា 2026–2027</div>
+      <div class="cta-big">សិក្សាឥតគិតថ្លៃ 3–5 ខែ</div>
+      <div class="cta-deadline">ចុះឈ្មោះមុនថ្ងៃទី 14 សីហា 2026</div>
+      <div class="cta-phone">070 533 397 | 070 533 379</div>
+      <div class="ring-deco"></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer-note">AYLA / Paññāsāstra International School — Battambang Campus &nbsp;•&nbsp; Content Planning Hub</div>
+
+<script>
+function copyPlan(){
+  const cards = document.querySelectorAll('.card');
+  let text = "7-Day Reels Plan for AYLA Promotion\n\n";
+  cards.forEach(c=>{
+    const day = c.querySelector('.day-badge').innerText;
+    const title = c.querySelector('.card-title').innerText;
+    text += day + " — " + title + "\n";
+  });
+  navigator.clipboard.writeText(text).then(()=>{alert('ចម្លងចំណងជើងទាំង 7 ថ្ងៃរួចរាល់!');});
+}
+</script>
+
+</body>
+</html>
